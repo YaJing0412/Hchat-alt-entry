@@ -27,7 +27,7 @@ internal data class HchatThemeImportResult(
 )
 
 /**
- * 主题包仓库：内置 assets/themes/*.hctheme.json + 用户导入（Hchat/themes/*.hctheme.json）。
+ * 主题包仓库：内置 assets/themes 下的 .hctheme.json + 用户导入（Hchat/themes 目录）。
  * 同一 id 冲突时用户导入优先；主题包校验失败统一回落到内置默认。
  */
 internal object HchatThemeRepository {
